@@ -1,2 +1,1 @@
-# goit-markup-hw-06
-homework
+Landing page Web Studio/ HTML/CSS
